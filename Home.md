@@ -27,5 +27,8 @@
 20. 
 
 # Pros y contra de KRAKEN
-
+## Pros
+## Contra
 # Pros y contra de CYPRESS
+## Pros
+## Contra
