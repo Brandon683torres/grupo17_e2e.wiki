@@ -80,3 +80,48 @@ las acciones o las respuestas de la API, lo que reduce la complejidad del códig
 5.	Dependencia del entorno local
 
 	Aunque Cypress ofrece un rendimiento increíble al ejecutarse directamente en el navegador, la herramienta depende de estar corriendo en el entorno local y no permite el control remoto como otros sistemas basados en WebDriver (como Selenium). Esto puede ser una limitación para equipos distribuidos que no tienen acceso directo a las máquinas locales.
+
+## Pros de Kraken Testing
+
+1.	Basado en JavaScript (Node.js)
+
+	Kraken está basado en JavaScript y se ejecuta dentro de un entorno Node.js, lo que facilita su integración en proyectos que ya utilizan JavaScript para el desarrollo y el testing. 
+
+2.	Facilidad de instalación
+
+	Al estar basado en Node.js, Kraken se puede instalar fácilmente utilizando npm, el gestor de paquetes de Node.js. Esto lo hace accesible para desarrolladores familiarizados con el entorno de Node.js, sin necesidad de configuraciones complejas.
+
+3.	Simulación de interacciones de usuarios
+
+	Kraken es capaz de simular de manera eficiente interacciones de usuario en aplicaciones web, incluyendo clics, desplazamiento, y entradas en formularios. Esto lo convierte en una herramienta útil para realizar pruebas end-to-end (E2E).
+
+4.	Integración con Gherkin
+
+	Kraken se integra con lógica Gherkin y permite la especificación de alto nivel en los casos de prueba.
+
+5.	Ecosistema de Node.js
+
+	Al estar basado en Node.js, Kraken puede aprovechar el ecosistema de bibliotecas y herramientas disponibles para Node.
+
+##	Contras de Kraken Testing
+
+1.	Comunidad pequeña – documentación difícil
+
+	Kraken no es tan popular como otras herramientas de testing, como Cypress o Selenium. Esto significa que la comunidad de soporte es más pequeña, lo que puede dificultar encontrar respuestas rápidas a problemas o ejemplos de código.
+
+2.	Documentación limitada
+
+	La documentación de Kraken, aunque está disponible, no es tan extensa o detallada como la de otras herramientas más populares. 
+	
+3.	Dependencia de Node.js
+
+	Kraken está diseñado para trabajar con Node.js, lo que significa que no es una opción viable para proyectos que no estén basados en JavaScript/Node
+	
+4.	No tan robusto como otras herramientas 
+
+	Aunque Kraken es capaz de hacer pruebas automáticas, su funcionalidad no es tan rica o completa como la de herramientas más establecidas como Selenium o Cypress, que cuentan con soporte más avanzado para casos complejos y una mayor compatibilidad con diferentes navegadores y plataformas.
+	
+5.	Configuración más compleja 
+
+	En Kraken la configuración y mantenimiento de los tests puede volverse complicado.
+
