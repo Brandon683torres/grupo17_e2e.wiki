@@ -10,11 +10,11 @@
 3. 
 4. 
 5. 
-6. 
-7. 
-8. 
-9. 
-10. 
+6. Crear una página con un vínculo a un video en YouTube y asignarle un Tag de Música
+7. Editar una página ya publicada y actualizar su publicación
+8. Despublicar una página y eliminarla
+9. Crear una página y programar su publicación para el día siguiente
+10. Cambiar el tag de una página existente
 11. 
 12. 
 13. 
