@@ -3,6 +3,7 @@
 2. Administración de Páginas
 3. Administración de Tags
 4. Administración de Suscriptores
+5. Configuraciones generales
 
 # Escenarios de prueba
 1. 
