@@ -6,23 +6,27 @@
 5. Configuraciones generales
 
 # Escenarios de prueba
-1. 
-2. 
-3. 
-4. 
-5. 
-6. 
-7. 
-8. 
-9. 
-10. 
-11. 
-12. 
-13. 
-14. 
-15. 
-16. 
-17. 
+1.	Creación de Post
+2.	Edición de Post existente
+3.	Eliminación de Post existente
+4.	Schedule de Post existente
+5.	Cambio de Excerpt en Post
+6.	Ordenar Post por Hora
+7.	Filtrar Post por Tag
+8.	Creación de Página
+9.	Actualización de Página existente
+10.	Eliminar Página existente
+11.	Creación de Tag
+12.	Modificación de Tag existente
+13.	Actualización de Tag existente
+14.	XXXX
+15.	XXXX
+16.	Creación de Miembro
+17.	Eliminación de Miembro existente
+18.	Actualización de Miembro existente
+19.	Exportar Miembros
+20.	Filtrar Miembros
+ 
 18. Crear una página con un vínculo a un video en YouTube y asignarle un Tag de Música
 19. Editar una página ya publicada y actualizar su contenido con un Post
 20. Despublicar una página y eliminarla
