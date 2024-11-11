@@ -19,7 +19,7 @@
 11.	Creación de Tag
 12.	Modificación de Tag existente
 13.	Actualización de Tag existente
-14.	XXXX
+14.	Actualización de Banner
 15.	XXXX
 16.	Creación de Miembro
 17.	Eliminación de Miembro existente
