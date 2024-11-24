@@ -44,7 +44,7 @@ MOCK_DATA_URL.json // Usado en diversos escenarios de pruebas
 
 MOCK_DATA_USER_PASSWORD.json // Usado en diversos escenarios de pruebas Login
 
-**Pseudo Aleatorias** - Construidas con Mockaroo y generando esquemas dinámicos de consulta vía URL . Todas las pruebas que contienen la palabra "pseudo" pueden consultarse y revisar la URL utilizada internamente para el llamado dinámico al sitio Mockaroo.
+**Pseudo Aleatorias** - Construidas con Mockaroo generando esquemas dinámicos de consulta vía URL. Todas las pruebas que contienen en el nombre del script la palabra "pseudo". Pueden consultarse dentro de cada script la URL utilizada internamente para el llamado dinámico al sitio Mockaroo.
 
 La técnica pseudo-aleatoria con Mockaroo implica generar datos que parecen aleatorios pero que en realidad son el resultado de procesos deterministas. Para ello, creamos una cuenta en Mockaroo. Luego configuramos los campos que necesitamos para probar, especificando el tipo de datos para cada uno (por ejemplo, nombres, direcciones, correos electrónicos, fechas, etc.).
 
