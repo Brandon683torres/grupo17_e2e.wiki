@@ -1,8 +1,8 @@
 Se utilizaron las 3 estrategias para generación de datos aprendidas en el curso:
 
-- Aleatoria - Utilizando la libreria Faker en donde se utilizaron diversas funciones para generar datos como correos, contraseñas, urls, etc.
+**- Aleatoria **- Utilizando la libreria Faker en donde se utilizaron diversas funciones para generar datos como correos, contraseñas, urls, etc.
 
-- Apriori - Utilizando datapools construidos con Mockaroo:
+**- Apriori** - Utilizando datapools construidos con Mockaroo:
 
 /11/2024  06:41 p. m.           173.892 MOCK_DATA_IMAGENES.json
 
@@ -34,8 +34,9 @@ Se utilizaron las 3 estrategias para generación de datos aprendidas en el curso
 
 21/11/2024  07:40 a. m.            12.401 MOCK_DATA_USER_PASSWORD.json
 
-- Pseudo Aleatorias - Construidas con Mockaroo y generando esquemas dinámicos de consulta vía URL
+**- Pseudo Aleatorias** - Construidas con Mockaroo y generando esquemas dinámicos de consulta vía URL
 
+**Reporte de incidencias**
 Se utilizó el producto JIRA para registar las 10 incidencias solicitadas que pueden consultar a través del siguiente link público:
 
 https://uniandes-team-coco.atlassian.net/jira/software/c/projects/GHOSTANDES/issues?jql=project%20%3D%20%22GHOSTANDES%22%20ORDER%20BY%20created%20DESC
