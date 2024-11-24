@@ -2,6 +2,10 @@ Se utilizaron las 3 estrategias para generación de datos aprendidas en el curso
 
 **- Aleatoria **- Utilizando la libreria Faker en donde se utilizaron diversas funciones para generar datos como correos, contraseñas, urls, etc.
 
+La técnica aleatoria con Faker se refiere al uso de la biblioteca Faker para generar datos aleatorios que simulan escenarios del mundo real. Esto es muy útil en pruebas de software porque permite evaluar cómo se comporta una aplicación con datos variados y realistas. 
+
+Se utilizó Faker la cual se utiliza como una biblioteca que genera datos falsos, como nombres, direcciones, correos electrónicos, números de teléfono, y muchos otros tipos de datos.
+
 **- Apriori** - Utilizando datapools construidos con Mockaroo:
 
 /11/2024  06:41 p. m.           173.892 MOCK_DATA_IMAGENES.json
