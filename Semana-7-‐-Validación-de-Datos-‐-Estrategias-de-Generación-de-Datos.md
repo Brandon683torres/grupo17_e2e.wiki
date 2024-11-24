@@ -50,7 +50,9 @@ La técnica pseudo-aleatoria con Mockaroo implica generar datos que parecen alea
 
 Generar los esquema y obtuvimos la URL del API en formato JSON. Para integrar estos datos en los escenarios de pruebas, se usa la URL del API de Mockaroo para obtener los datos durante la ejecución de las pruebas.
 
-Casos de Pruebas desarrollado . A continuación se listan los 120 de Prueba desarrolados para esta tarea:
+**Casos de Pruebas desarrollados** 
+
+A continuación se listan los 120 de Prueba desarrolados para esta tarea:
 
 01_invalidLogin_aleatorio.cy.js
 02_invalidLoginDatosLargos_aleatorio.cy.js
