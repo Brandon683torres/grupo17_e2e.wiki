@@ -301,6 +301,6 @@ Se utilizó el producto JIRA para registar las 10 incidencias solicitadas que pu
 
 https://uniandes-team-coco.atlassian.net/jira/software/c/projects/GHOSTANDES/issues?jql=project%20%3D%20%22GHOSTANDES%22%20ORDER%20BY%20created%20DESC
 
-El proyecto GhostAndes es publico, puede iniciar sesion con cualquier usuario/password ( ejemplo gmail ) y podra visualizarlo.
+El proyecto GhostAndes es publico, puede iniciar sesion con cualquier usuario/password del dominio uniandes.edu.co y podra visualizarlo.
 
 Quedaron registradas con los identificadores: GHOSTANDES-12 al GHOSTANDES-21
