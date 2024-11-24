@@ -1,12 +1,12 @@
 Se utilizaron las 3 estrategias para generación de datos aprendidas en el curso:
 
-**- **Aleatoria** **- Utilizando la libreria Faker en donde se utilizaron diversas funciones para generar datos como correos, contraseñas, urls, etc.
+**Aleatoria** - Utilizando la libreria Faker en donde se utilizaron diversas funciones para generar datos como correos, contraseñas, urls, etc.
 
 La técnica aleatoria con Faker se refiere al uso de la biblioteca Faker para generar datos aleatorios que simulan escenarios del mundo real. Esto es muy útil en pruebas de software porque permite evaluar cómo se comporta una aplicación con datos variados y realistas. 
 
 Se utilizó Faker la cual se utiliza como una biblioteca que genera datos falsos, como nombres, direcciones, correos electrónicos, números de teléfono, y muchos otros tipos de datos.
 
-**- Apriori** - Utilizando datapools tipo .JSON construidos con Mockaroo 
+**Apriori **- Utilizando datapools tipo .JSON construidos con Mockaroo 
 
 La técnica aleatoria a priori con Mockaroo implica la creación de datos de prueba basados en configuraciones y conocimientos previos, antes de ejecutar pruebas. Mockaroo permite generar datos ficticios personalizados que se alinean con las necesidades específicas de las pruebas.
 
@@ -44,7 +44,7 @@ Pueden observarse consultado cada archivo:
 
 21/11/2024  07:40 a. m.            12.401 MOCK_DATA_USER_PASSWORD.json
 
-**- **Pseudo Aleatorias** ** - Construidas con Mockaroo y generando esquemas dinámicos de consulta vía URL . Todas las pruebas que contienen la palabra "pseudo" pueden consultarse y revisar la URL utilizada internamente para el llamado dinámico al sitio Mockaroo.
+**Pseudo Aleatorias** - Construidas con Mockaroo y generando esquemas dinámicos de consulta vía URL . Todas las pruebas que contienen la palabra "pseudo" pueden consultarse y revisar la URL utilizada internamente para el llamado dinámico al sitio Mockaroo.
 
 **Reporte de incidencias**
 Se utilizó el producto JIRA para registar las 10 incidencias solicitadas que pueden consultar a través del siguiente link público:
