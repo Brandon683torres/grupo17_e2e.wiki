@@ -48,7 +48,7 @@ MOCK_DATA_USER_PASSWORD.json // Usado en diversos escenarios de pruebas Login
 
 La técnica pseudo-aleatoria con Mockaroo implica generar datos que parecen aleatorios pero que en realidad son el resultado de procesos deterministas. Para ello, creamos una cuenta en Mockaroo. Luego configuramos los campos que necesitamos para probar, especificando el tipo de datos para cada uno (por ejemplo, nombres, direcciones, correos electrónicos, fechas, etc.).
 
-Generar los esquema y obtuvimos la URL del API en formato JSON. Para integrar estos datos en los escenarios de pruebas, se usa la URL del API de Mockaroo para obtener los datos durante la ejecución de las pruebas.
+Al generar los esquemas obtuvimos la URL del API configurado por Mockaroo. Para integrar estos datos en los escenarios de pruebas, se usa la URL del API de Mockaroo y así obtener los datos durante la ejecución de cada prueba.
 
 **Casos de Pruebas desarrollados** 
 
