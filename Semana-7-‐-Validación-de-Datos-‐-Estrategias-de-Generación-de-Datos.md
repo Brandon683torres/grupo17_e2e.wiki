@@ -289,6 +289,7 @@ A continuación se listan los 120 de Prueba desarrolados para esta tarea:
 
 
 **Reporte de incidencias**
+
 Se utilizó el producto JIRA para registar las 10 incidencias solicitadas que pueden consultar a través del siguiente link público:
 
 https://uniandes-team-coco.atlassian.net/jira/software/c/projects/GHOSTANDES/issues?jql=project%20%3D%20%22GHOSTANDES%22%20ORDER%20BY%20created%20DESC
