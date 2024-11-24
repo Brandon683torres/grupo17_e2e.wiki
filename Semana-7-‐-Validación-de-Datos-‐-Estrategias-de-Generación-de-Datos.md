@@ -135,6 +135,7 @@ A continuación se listan los 120 de Prueba desarrolados para esta tarea:
 40_createTagDifferentOrderSlugColor_aleatorio.cy.js
 
 41_createTagDifferentNameDelete_aleatorio.cy.js
+
 42_createTagSlugDelete_aleatorio.cy.js
 
 43_createTagTextoLargo_aleatorio.cy.js
