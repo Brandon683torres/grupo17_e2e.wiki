@@ -6,7 +6,13 @@ La técnica aleatoria con Faker se refiere al uso de la biblioteca Faker para ge
 
 Se utilizó Faker la cual se utiliza como una biblioteca que genera datos falsos, como nombres, direcciones, correos electrónicos, números de teléfono, y muchos otros tipos de datos.
 
-**- Apriori** - Utilizando datapools tipo .JSON construidos con Mockaroo y que pueden observarse consultado cada archivo:
+**- Apriori** - Utilizando datapools tipo .JSON construidos con Mockaroo 
+
+La técnica aleatoria a priori con Mockaroo implica la creación de datos de prueba basados en configuraciones y conocimientos previos, antes de ejecutar pruebas. Mockaroo permite generar datos ficticios personalizados que se alinean con las necesidades específicas de las pruebas.
+
+Mediante la tecnica a priori con Mockaroo pudimos  generar datos falsos realistas en formato JSON básicamente. La técnica a priori con Mockaroo se basa en definir de antemano las estructuras y tipos de datos necesarios para realizar las pruebas de Ghost.
+
+Pueden observarse consultado cada archivo:
 
 /11/2024  06:41 p. m.           173.892 MOCK_DATA_IMAGENES.json
 
