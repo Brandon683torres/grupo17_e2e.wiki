@@ -14,35 +14,35 @@ Mediante la tecnica a priori con Mockaroo pudimos  generar datos falsos realista
 
 Pueden observarse consultado cada archivo:
 
-/11/2024  06:41 p. m.           173.892 MOCK_DATA_IMAGENES.json
+MOCK_DATA_IMAGENES.json  // Usado en diversos escenarios de pruebas
 
-21/11/2024  06:22 p. m.            27.516 MOCK_DATA_LARGA.json
+MOCK_DATA_LARGA.json // Usado en diversos escenarios de pruebas
 
-23/11/2024  01:06 a. m.            68.703 MOCK_DATA_MEMBERS.json
+MOCK_DATA_MEMBERS.json // Usado en diversos escenarios de pruebas Miembros
 
-21/11/2024  08:40 p. m.                84 MOCK_DATA_ORDER1.json
+MOCK_DATA_ORDER1.json // Usado en escenarios de criterios de ordenamiento Posts y Pages
 
-21/11/2024  08:52 p. m.               169 MOCK_DATA_ORDER2.json
+MOCK_DATA_ORDER2.json // Usado en escenarios de criterios de ordenamiento Posts y Pages
 
-23/11/2024  10:42 a. m.               138 MOCK_DATA_ORDER3.json
+MOCK_DATA_ORDER3.json // Usado en escenarios de criterios de ordenamiento Posts y Pages
 
-21/11/2024  07:16 p. m.            45.265 MOCK_DATA_PAGE1.json
+MOCK_DATA_PAGE1.json // Usado en escenarios de pruebas Pages
 
-21/11/2024  07:42 p. m.            17.000 MOCK_DATA_PAGE2.json
+MOCK_DATA_PAGE2.json // Usado en escenarios de pruebas Pages
 
-21/11/2024  07:48 p. m.           170.894 MOCK_DATA_PAGE3.json
+MOCK_DATA_PAGE3.json // Usado en escenarios de pruebas Pages
 
-21/11/2024  07:16 p. m.            45.265 MOCK_DATA_POST1.json
+MOCK_DATA_POST1.json // Usado en escenarios de pruebas Posts
 
-21/11/2024  07:42 p. m.            17.000 MOCK_DATA_POST2.json
+MOCK_DATA_POST2.json // Usado en escenarios de pruebas Posts
 
-21/11/2024  07:48 p. m.           170.894 MOCK_DATA_POST3.json
+MOCK_DATA_POST3.json // Usado en escenarios de pruebas Posts
 
-23/11/2024  03:43 p. m.           947.962 MOCK_DATA_TAGS.json
+MOCK_DATA_TAGS.json // Usado en escenarios de pruebas Tags
 
-21/11/2024  08:12 p. m.           130.882 MOCK_DATA_URL.json
+MOCK_DATA_URL.json // Usado en diversos escenarios de pruebas
 
-21/11/2024  07:40 a. m.            12.401 MOCK_DATA_USER_PASSWORD.json
+MOCK_DATA_USER_PASSWORD.json // Usado en diversos escenarios de pruebas Login
 
 **Pseudo Aleatorias** - Construidas con Mockaroo y generando esquemas dinámicos de consulta vía URL . Todas las pruebas que contienen la palabra "pseudo" pueden consultarse y revisar la URL utilizada internamente para el llamado dinámico al sitio Mockaroo.
 
