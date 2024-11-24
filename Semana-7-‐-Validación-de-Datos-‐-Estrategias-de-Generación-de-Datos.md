@@ -210,6 +210,8 @@ A continuación se listan los 120 de Prueba desarrolados para esta tarea:
 
 78_createPageTituloCorto_apriori.cy.js
 
+79_createPostRegularExpression_aleatorio.cy.js
+
 80_createPageTituloLargo_apriori.cy.js
 
 81_createPage_pseudo.cy.js
@@ -225,6 +227,10 @@ A continuación se listan los 120 de Prueba desarrolados para esta tarea:
 86_orderPage_pseudo.cy.js
 
 87_orderPageFeatured_pseudo.cy.js
+
+88_createPageRegularExpression_apriori.cy.js
+
+89_createTagRegularExpression_aleatorio.cy.js
 
 90_createPageTituloLargo_pseudo.cy.js
 
