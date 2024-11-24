@@ -38,7 +38,7 @@ Se utilizó Faker la cual se utiliza como una biblioteca que genera datos falsos
 
 21/11/2024  07:40 a. m.            12.401 MOCK_DATA_USER_PASSWORD.json
 
-**- **Pseudo Aleatorias** ** - Construidas con Mockaroo y generando esquemas dinámicos de consulta vía URL
+**- **Pseudo Aleatorias** ** - Construidas con Mockaroo y generando esquemas dinámicos de consulta vía URL . Todas las pruebas que contienen la palabra "pseudo" pueden consultarse y revisar la URL utilizada internamente para el llamado dinámico al sitio Mockaroo.
 
 **Reporte de incidencias**
 Se utilizó el producto JIRA para registar las 10 incidencias solicitadas que pueden consultar a través del siguiente link público:
